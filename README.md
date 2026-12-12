@@ -52,7 +52,7 @@ Keduanya harus bisa saling ping (nyambung satu jaringan). Itu saja intinya.
 4. **Yang harus muncul**: tulisan "Apache" dan "MySQL" berubah warna hijau
    dan ada tulisan "Running".
 
-📸 **[FOTO 1]** — Screenshot XAMPP Control Panel dengan Apache & MySQL hijau.
+<img width="666" height="433" alt="**[FOTO 1]** — Screenshot XAMPP Control Panel dengan Apache & MySQL hijau." src="https://github.com/user-attachments/assets/79aa46f9-2af8-4450-b778-8021af0d48a7" />
 
 ### Langkah 1.2 — Cari tahu alamat IP komputer Server
 
@@ -64,7 +64,7 @@ Keduanya harus bisa saling ping (nyambung satu jaringan). Itu saja intinya.
 3. Cari baris **IPv4 Address**, contoh: `192.168.1.5`. **Catat angka ini**,
    kita akan pakai terus sebagai "IP Server" di seluruh panduan ini.
 
-📸 **[FOTO 2]** — Screenshot hasil `ipconfig` dengan IPv4 Address terlihat.
+<img width="1113" height="621" alt="**[FOTO 2]** — Screenshot hasil `ipconfig` dengan IPv4 Address terlihat." src="https://github.com/user-attachments/assets/5a237519-e977-4c75-8263-5f7e2865ed8b" />
 
 > Dari sini sampai akhir panduan, setiap kali saya tulis `IP_SERVER`,
 > gantilah dengan angka IP yang Anda catat tadi. Contoh: kalau IP Anda
@@ -90,8 +90,7 @@ Keduanya harus bisa saling ping (nyambung satu jaringan). Itu saja intinya.
 5. **Yang harus muncul**: pesan hijau "Query berhasil dijalankan" dan di
    panel kiri muncul database baru bernama `rfid_absen_rentan`.
 
-📸 **[FOTO 3]** — Screenshot phpMyAdmin setelah database `rfid_absen_rentan`
-berhasil dibuat.
+<img width="1913" height="1199" alt="**[FOTO 3]** — Screenshot phpMyAdmin setelah database berhasil dibuat." src="https://github.com/user-attachments/assets/6c5f1de4-7f8d-421b-b77a-3f6f1b05ff16" />
 
 ### Langkah 1.5 — Tes website baseline
 
